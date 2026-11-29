@@ -8,9 +8,9 @@ precisa de uma pessoa, ele **abre um chamado de suporte chamando uma ferramenta*
 
 Funciona pelo terminal (chat interativo) e por uma **API HTTP** feita com FastAPI.
 
-<!-- Demonstração: adicionar docs/demo.gif e descomentar a linha abaixo.
-![Demonstração](docs/demo.gif)
--->
+![Demonstração: o assistente responde pela FAQ, recusa uma pergunta fora do escopo e abre um chamado](docs/demo.gif)
+
+*Conversa real com o Gemini pelo chat do terminal, reproduzida em animação.*
 
 > Projeto fictício, criado para estudo. Sem nenhum vínculo com o Clube de Regatas do
 > Flamengo. Planos, preços e regras da FAQ são inventados.
